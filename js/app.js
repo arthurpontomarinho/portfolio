@@ -153,7 +153,7 @@
     e.preventDefault();
     const nome = $("#f-nome").value.trim(), email = $("#f-email").value.trim(), msg = $("#f-msg").value.trim();
     const body = `${msg}\n\n— ${nome}${email ? ` <${email}>` : ""}`;
-    location.href = `mailto:arthurmarinho88@icloud.com?subject=${encodeURIComponent("Contato pelo portfolio — " + (nome || "visitante"))}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:arthurpontomarinho@gmail.com?subject=${encodeURIComponent("Contato pelo portfolio — " + (nome || "visitante"))}&body=${encodeURIComponent(body)}`;
     $("#form-note").textContent = "Obrigado! Respondo em breve.";
   });
 

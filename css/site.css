@@ -43,10 +43,6 @@
 .about-facts dd { margin: 0; font-size: 15px; line-height: 24px; color: color-mix(in srgb, var(--color-text) 78%, transparent); }
 
 .about-kicker { font-size: 13px; line-height: 1.4; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent); font-weight: 700; margin: 0 0 20px; }
-.about-quote {
-  font-family: var(--font-heading); font-weight: 800; font-size: clamp(38px, 5vw, 64px);
-  line-height: 1.02; letter-spacing: -0.02em; margin: 0 0 40px; max-width: 14ch; text-wrap: balance;
-}
 .about-text { max-width: 62ch; }
 .about-text p { font-size: 16.5px; line-height: 30px; margin: 0 0 20px; color: color-mix(in srgb, var(--color-text) 80%, transparent); }
 .about-text p:last-child { margin-bottom: 0; }
@@ -97,7 +93,6 @@
   .about-block { padding: 48px 0; }
 }
 @media (max-width: 720px) {
-  .about-quote { font-size: clamp(34px, 10vw, 46px) !important; }
   .about-h { font-size: 28px !important; }
   .about-text .about-lead { font-size: 18px; line-height: 30px; }
 }
@@ -139,3 +134,11 @@ h1.sr-only + .about-intro { margin-top: 0 !important; padding-top: 24px; }
 .dev-gallery .slot { width: 100%; border: 2px solid var(--color-text); transition: transform .15s ease, box-shadow .15s ease; }
 .dev-gallery figure:hover .slot { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 0 var(--color-text); }
 @media (max-width: 560px) { .dev-gallery { columns: 2; } }
+
+/* Contact page: list of channels beside the form */
+.contact-list { list-style: none; margin: 0; padding: 0; }
+.contact-list li { border-top: 2px solid var(--color-divider); }
+.contact-list li:last-child { border-bottom: 2px solid var(--color-divider); }
+.contact-list a { display: grid; gap: 6px; padding: 16px 0; }
+.contact-k { font-size: 13px; line-height: 1.4; letter-spacing: 0.08em; text-transform: uppercase; }
+.contact-v { font-family: var(--font-heading); font-weight: 800; font-size: clamp(19px, 2vw, 24px); line-height: 1.2; letter-spacing: -0.01em; overflow-wrap: anywhere; }
